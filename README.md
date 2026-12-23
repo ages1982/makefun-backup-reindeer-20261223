@@ -6,7 +6,7 @@
 
 A small deterministic Python program (standard library only, no network)
 that writes the entry text (132 characters, gate 160)
-to `/output/entry.txt` and prints it. Brief: single line <=160 chars naming Santa's backup reindeer, joke in one breath, original name, economy.
+to `/output/entry.txt` and prints it. Brief: single line <=160 chars naming Santa backup reindeer, joke in one breath, original name, economy.
 
 > Santa's backup reindeer is Sir Prances-When-Available, who only flies if the sleigh has heated seats and nobody says 'quick detour.'
 

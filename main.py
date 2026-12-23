@@ -8,4 +8,4 @@ try:
 except OSError:
     pass
 print(ENTRY)
-# v2: final after draft review against the brief (single line <=160 chars naming Santa's backup reindeer, joke in one breath, original name, economy); 132 characters, within the 160-character gate.
+# v2: final after draft review against the brief (single line <=160 chars naming Santa backup reindeer, joke in one breath, original name, economy); 132 characters, within the 160-character gate.
